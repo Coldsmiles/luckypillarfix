@@ -1,0 +1,8 @@
+name: luckypillarfix
+version: '1.0-SNAPSHOT'
+main: cn.infstar.luckypillarfix.Luckypillarfix
+api-version: '1.21'
+prefix: MobDropControl
+load: STARTUP
+authors: [ Coldsmile_7 ]
+website: www.infstar.cn
